@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        let bookName = prompt("Nhap ten sach:");
+        let serial = +prompt("Nhap so thu tu:")
+
+        let result = bookName.trim().toUpperCase();
+
+        let bookID = 'LIB - ' + result + ' - ' + serial;
+
+        console.log('Tên sách gốc: ' + bookName);
+        console.log('Mã sách sau chuẩn hóa: ' + bookID);
+    </script>
+    
+</body>
+</html>
